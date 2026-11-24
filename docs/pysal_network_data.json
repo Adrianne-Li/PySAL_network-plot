@@ -1,14 +1,14 @@
 {
-  "generated_at_utc": "2026-11-16 22:48:42 UTC",
+  "generated_at_utc": "2026-11-24 00:40:00 UTC",
   "nodes": [
     {
       "id": "access",
       "label": "access",
       "color": "orange",
-      "value": 10.0,
-      "title": "access|data not available for now|14|31",
+      "value": 39.38646208622207,
+      "title": "access|33,188|14|31",
       "package_type": "module",
-      "downloads_last_month": null,
+      "downloads_last_month": 33188,
       "contributors": 14,
       "stars": 31,
       "repo_url": "https://github.com/pysal/access",
@@ -18,10 +18,10 @@
       "id": "affine",
       "label": "affine",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "affine|data not available for now|data not available for now|data not available for now",
+      "value": 54.584190817795395,
+      "title": "affine|7,229,466|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 7229466,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -31,10 +31,10 @@
       "id": "attrs",
       "label": "attrs",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "attrs|data not available for now|data not available for now|data not available for now",
+      "value": 68.202894906285,
+      "title": "attrs|900,101,579|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 900101579,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -44,10 +44,10 @@
       "id": "beautifulsoup4",
       "label": "beautifulsoup4",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "beautifulsoup4|data not available for now|data not available for now|data not available for now",
+      "value": 65.2300122536075,
+      "title": "beautifulsoup4|313,996,611|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 313996611,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -57,10 +57,10 @@
       "id": "certifi",
       "label": "certifi",
       "color": "lightblue",
-      "value": 69.9757118062439,
-      "title": "certifi|1,686,679,573|data not available for now|data not available for now",
+      "value": 70.00248486647489,
+      "title": "certifi|1,702,752,465|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 1686679573,
+      "downloads_last_month": 1702752465,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -70,10 +70,10 @@
       "id": "charset-normalizer",
       "label": "charset-normalizer",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "charset-normalizer|data not available for now|data not available for now|data not available for now",
+      "value": 69.61772111109755,
+      "title": "charset-normalizer|1,485,788,846|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 1485788846,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -96,10 +96,10 @@
       "id": "click-plugins",
       "label": "click-plugins",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "click-plugins|data not available for now|data not available for now|data not available for now",
+      "value": 60.33433600695956,
+      "title": "click-plugins|55,429,887|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 55429887,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -122,10 +122,10 @@
       "id": "cloudpickle",
       "label": "cloudpickle",
       "color": "lightblue",
-      "value": 64.05781616761462,
-      "title": "cloudpickle|207,294,176|data not available for now|data not available for now",
+      "value": 64.17602466370636,
+      "title": "cloudpickle|216,158,851|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 207294176,
+      "downloads_last_month": 216158851,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -161,10 +161,10 @@
       "id": "deprecation",
       "label": "deprecation",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "deprecation|data not available for now|data not available for now|data not available for now",
+      "value": 61.21628600068191,
+      "title": "deprecation|75,758,019|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 75758019,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -174,11 +174,11 @@
       "id": "esda",
       "label": "esda",
       "color": "orange",
-      "value": 44.28774113682074,
-      "title": "esda|188,380|48|263",
+      "value": 44.09501421872452,
+      "title": "esda|175,948|49|263",
       "package_type": "module",
-      "downloads_last_month": 188380,
-      "contributors": 48,
+      "downloads_last_month": 175948,
+      "contributors": 49,
       "stars": 263,
       "repo_url": "https://github.com/pysal/esda",
       "pypi_url": "https://pypi.org/project/esda/"
@@ -187,10 +187,10 @@
       "id": "fonttools",
       "label": "fonttools",
       "color": "lightblue",
-      "value": 64.51129271564298,
-      "title": "fonttools|243,418,019|data not available for now|data not available for now",
+      "value": 64.65471882798768,
+      "title": "fonttools|256,105,131|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 243418019,
+      "downloads_last_month": 256105131,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -200,10 +200,10 @@
       "id": "formulaic",
       "label": "formulaic",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "formulaic|data not available for now|data not available for now|data not available for now",
+      "value": 56.832100297873325,
+      "title": "formulaic|16,030,183|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 16030183,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -213,12 +213,12 @@
       "id": "geopandas",
       "label": "geopandas",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "geopandas|data not available for now|273|5,301",
+      "value": 56.486239484879874,
+      "title": "geopandas|14,181,727|273|5,310",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 14181727,
       "contributors": 273,
-      "stars": 5301,
+      "stars": 5310,
       "repo_url": "https://github.com/geopandas/geopandas",
       "pypi_url": "https://pypi.org/project/geopandas/"
     },
@@ -226,10 +226,10 @@
       "id": "giddy",
       "label": "giddy",
       "color": "orange",
-      "value": 10.0,
-      "title": "giddy|data not available for now|18|77",
+      "value": 41.090214879643064,
+      "title": "giddy|60,688|18|77",
       "package_type": "module",
-      "downloads_last_month": null,
+      "downloads_last_month": 60688,
       "contributors": 18,
       "stars": 77,
       "repo_url": "https://github.com/pysal/giddy",
@@ -239,10 +239,10 @@
       "id": "gwlearn",
       "label": "gwlearn",
       "color": "lightblue",
-      "value": 37.037577714281376,
-      "title": "gwlearn|14,441|data not available for now|data not available for now",
+      "value": 36.32922747561544,
+      "title": "gwlearn|11,236|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 14441,
+      "downloads_last_month": 11236,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -252,10 +252,10 @@
       "id": "idna",
       "label": "idna",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "idna|data not available for now|data not available for now|data not available for now",
+      "value": 69.96494271981791,
+      "title": "idna|1,680,257,346|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 1680257346,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -265,10 +265,10 @@
       "id": "inequality",
       "label": "inequality",
       "color": "orange",
-      "value": 10.0,
-      "title": "inequality|data not available for now|12|37",
+      "value": 39.368629233505246,
+      "title": "inequality|32,979|12|37",
       "package_type": "module",
-      "downloads_last_month": null,
+      "downloads_last_month": 32979,
       "contributors": 12,
       "stars": 37,
       "repo_url": "https://github.com/pysal/inequality",
@@ -278,10 +278,10 @@
       "id": "interface-meta",
       "label": "interface-meta",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "interface-meta|data not available for now|data not available for now|data not available for now",
+      "value": 56.79533331597222,
+      "title": "interface-meta|15,822,752|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 15822752,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -291,10 +291,10 @@
       "id": "jinja2",
       "label": "jinja2",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "jinja2|data not available for now|data not available for now|data not available for now",
+      "value": 67.51519247297753,
+      "title": "jinja2|705,490,466|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 705490466,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -304,10 +304,10 @@
       "id": "joblib",
       "label": "joblib",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "joblib|data not available for now|data not available for now|data not available for now",
+      "value": 63.939319841004675,
+      "title": "joblib|198,772,773|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 198772773,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -317,10 +317,10 @@
       "id": "kiwisolver",
       "label": "kiwisolver",
       "color": "lightblue",
-      "value": 10.0,
-      "title": "kiwisolver|data not available for now|data not available for now|data not available for now",
+      "value": 63.76298473977482,
+      "title": "kiwisolver|186,736,158|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": null,
+      "downloads_last_month": 186736158,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -330,10 +330,10 @@
       "id": "lazy-loader",
       "label": "lazy-loader",
       "color": "lightblue",
-      "value": 59.11698443761697,
-      "title": "lazy-loader|36,012,986|data not available for now|data not available for now",
+      "value": 59.34813205767694,
+      "title": "lazy-loader|39,085,917|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 36012986,
+      "downloads_last_month": 39085917,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -343,10 +343,10 @@
       "id": "libpysal",
       "label": "libpysal",
       "color": "orange",
-      "value": 10.0,
-      "title": "libpysal|data not available for now|82|294",
+      "value": 45.99324549726239,
+      "title": "libpysal|344,684|82|294",
       "package_type": "module",
-      "downloads_last_month": null,
+      "downloads_last_month": 344684,
       "contributors": 82,
       "stars": 294,
       "repo_url": "https://github.com/pysal/libpysal",
@@ -356,10 +356,10 @@
       "id": "llvmlite",
       "label": "llvmlite",
       "color": "lightblue",
-      "value": 60.84029475842962,
-      "title": "llvmlite|66,310,729|data not available for now|data not available for now",
+      "value": 60.9464107364333,
+      "title": "llvmlite|68,850,855|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 66310729,
+      "downloads_last_month": 68850855,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -369,10 +369,10 @@
       "id": "mapclassify",
       "label": "mapclassify",
       "color": "orange",
-      "value": 46.9322757523851,
-      "title": "mapclassify|480,715|32|151",
+      "value": 46.91816461094529,
+      "title": "mapclassify|478,318|32|151",
       "package_type": "module",
-      "downloads_last_month": 480715,
+      "downloads_last_month": 478318,
       "contributors": 32,
       "stars": 151,
       "repo_url": "https://github.com/pysal/mapclassify",
@@ -382,10 +382,10 @@
       "id": "markupsafe",
       "label": "markupsafe",
       "color": "lightblue",
-      "value": 67.96555533376129,
-      "title": "markupsafe|827,518,560|data not available for now|data not available for now",
+      "value": 68.02252523486065,
+      "title": "markupsafe|844,388,565|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 827518560,
+      "downloads_last_month": 844388565,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -395,12 +395,12 @@
       "id": "matplotlib",
       "label": "matplotlib",
       "color": "lightblue",
-      "value": 63.783418814718054,
-      "title": "matplotlib|188,092,779|1,938|23,467",
+      "value": 63.92078043568195,
+      "title": "matplotlib|197,471,616|1,941|23,493",
       "package_type": "external",
-      "downloads_last_month": 188092779,
-      "contributors": 1938,
-      "stars": 23467,
+      "downloads_last_month": 197471616,
+      "contributors": 1941,
+      "stars": 23493,
       "repo_url": "https://github.com/matplotlib/matplotlib",
       "pypi_url": "https://pypi.org/project/matplotlib/"
     },
@@ -408,12 +408,12 @@
       "id": "mgwr",
       "label": "mgwr",
       "color": "orange",
-      "value": 40.06553415846005,
-      "title": "mgwr|42,214|15|438",
+      "value": 39.834454694761774,
+      "title": "mgwr|38,896|15|439",
       "package_type": "module",
-      "downloads_last_month": 42214,
+      "downloads_last_month": 38896,
       "contributors": 15,
-      "stars": 438,
+      "stars": 439,
       "repo_url": "https://github.com/pysal/mgwr",
       "pypi_url": "https://pypi.org/project/mgwr/"
     },
@@ -421,12 +421,12 @@
       "id": "momepy",
       "label": "momepy",
       "color": "orange",
-      "value": 41.69180994147024,
-      "title": "momepy|75,103|22|639",
+      "value": 41.533894844342385,
+      "title": "momepy|71,017|22|640",
       "package_type": "module",
-      "downloads_last_month": 75103,
+      "downloads_last_month": 71017,
       "contributors": 22,
-      "stars": 639,
+      "stars": 640,
       "repo_url": "https://github.com/pysal/momepy",
       "pypi_url": "https://pypi.org/project/momepy/"
     },
@@ -434,10 +434,10 @@
       "id": "mpmath",
       "label": "mpmath",
       "color": "lightblue",
-      "value": 63.3526015747274,
-      "title": "mpmath|161,470,261|data not available for now|data not available for now",
+      "value": 63.43391388449039,
+      "title": "mpmath|166,188,946|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 161470261,
+      "downloads_last_month": 166188946,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -447,10 +447,10 @@
       "id": "narwhals",
       "label": "narwhals",
       "color": "lightblue",
-      "value": 62.99260007574511,
-      "title": "narwhals|142,137,182|data not available for now|data not available for now",
+      "value": 63.130096607341045,
+      "title": "narwhals|149,231,675|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 142137182,
+      "downloads_last_month": 149231675,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -460,12 +460,12 @@
       "id": "networkx",
       "label": "networkx",
       "color": "lightblue",
-      "value": 64.77612836366609,
-      "title": "networkx|267,360,146|864|17,395",
+      "value": 64.90201116507755,
+      "title": "networkx|279,552,419|865|17,414",
       "package_type": "external",
-      "downloads_last_month": 267360146,
-      "contributors": 864,
-      "stars": 17395,
+      "downloads_last_month": 279552419,
+      "contributors": 865,
+      "stars": 17414,
       "repo_url": "https://github.com/networkx/networkx",
       "pypi_url": "https://pypi.org/project/networkx/"
     },
@@ -473,10 +473,10 @@
       "id": "numba",
       "label": "numba",
       "color": "lightblue",
-      "value": 60.860649953045034,
-      "title": "numba|66,790,604|data not available for now|data not available for now",
+      "value": 60.97904880880143,
+      "title": "numba|69,651,517|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 66790604,
+      "downloads_last_month": 69651517,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -486,12 +486,12 @@
       "id": "numpy",
       "label": "numpy",
       "color": "lightblue",
-      "value": 68.71282397651416,
-      "title": "numpy|1,078,306,318|2,191|33,389",
+      "value": 68.79643096112794,
+      "title": "numpy|1,110,720,437|2,203|33,454",
       "package_type": "external",
-      "downloads_last_month": 1078306318,
-      "contributors": 2191,
-      "stars": 33389,
+      "downloads_last_month": 1110720437,
+      "contributors": 2203,
+      "stars": 33454,
       "repo_url": "https://github.com/numpy/numpy",
       "pypi_url": "https://pypi.org/project/numpy/"
     },
@@ -499,10 +499,10 @@
       "id": "packaging",
       "label": "packaging",
       "color": "lightblue",
-      "value": 70.1796385674042,
-      "title": "packaging|1,813,033,936|data not available for now|data not available for now",
+      "value": 10.0,
+      "title": "packaging|data not available for now|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 1813033936,
+      "downloads_last_month": null,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -512,12 +512,12 @@
       "id": "pandas",
       "label": "pandas",
       "color": "lightblue",
-      "value": 67.44628238989552,
-      "title": "pandas|688,477,256|4,400|50,542",
+      "value": 67.4991362641399,
+      "title": "pandas|701,489,158|4,403|50,608",
       "package_type": "external",
-      "downloads_last_month": 688477256,
-      "contributors": 4400,
-      "stars": 50542,
+      "downloads_last_month": 701489158,
+      "contributors": 4403,
+      "stars": 50608,
       "repo_url": "https://github.com/pandas-dev/pandas",
       "pypi_url": "https://pypi.org/project/pandas/"
     },
@@ -525,10 +525,10 @@
       "id": "patsy",
       "label": "patsy",
       "color": "lightblue",
-      "value": 59.09399586767507,
-      "title": "patsy|35,720,903|data not available for now|data not available for now",
+      "value": 59.28571957143128,
+      "title": "patsy|38,231,240|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 35720903,
+      "downloads_last_month": 38231240,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -538,10 +538,10 @@
       "id": "pillow",
       "label": "pillow",
       "color": "lightblue",
-      "value": 67.41771517597763,
-      "title": "pillow|681,545,166|data not available for now|data not available for now",
+      "value": 67.49990133291476,
+      "title": "pillow|701,679,302|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 681545166,
+      "downloads_last_month": 701679302,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -551,10 +551,10 @@
       "id": "platformdirs",
       "label": "platformdirs",
       "color": "lightblue",
-      "value": 67.20918536231993,
-      "title": "platformdirs|633,013,733|data not available for now|data not available for now",
+      "value": 67.26406864699696,
+      "title": "platformdirs|645,441,245|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 633013733,
+      "downloads_last_month": 645441245,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -564,12 +564,12 @@
       "id": "pointpats",
       "label": "pointpats",
       "color": "orange",
-      "value": 41.123094412417586,
-      "title": "pointpats|61,399|20|96",
+      "value": 41.07874907653143,
+      "title": "pointpats|60,442|20|97",
       "package_type": "module",
-      "downloads_last_month": 61399,
+      "downloads_last_month": 60442,
       "contributors": 20,
-      "stars": 96,
+      "stars": 97,
       "repo_url": "https://github.com/pysal/pointpats",
       "pypi_url": "https://pypi.org/project/pointpats/"
     },
@@ -577,10 +577,10 @@
       "id": "pulp",
       "label": "pulp",
       "color": "lightblue",
-      "value": 54.08391538417968,
-      "title": "pulp|6,055,371|data not available for now|data not available for now",
+      "value": 54.18545989164137,
+      "title": "pulp|6,277,157|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 6055371,
+      "downloads_last_month": 6277157,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -590,10 +590,10 @@
       "id": "pyogrio",
       "label": "pyogrio",
       "color": "lightblue",
-      "value": 56.4171481772241,
-      "title": "pyogrio|13,838,840|data not available for now|data not available for now",
+      "value": 56.38838633763825,
+      "title": "pyogrio|13,698,556|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 13838840,
+      "downloads_last_month": 13698556,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -603,10 +603,10 @@
       "id": "pyparsing",
       "label": "pyparsing",
       "color": "lightblue",
-      "value": 65.76259740748249,
-      "title": "pyparsing|379,193,722|data not available for now|data not available for now",
+      "value": 65.8572679005208,
+      "title": "pyparsing|392,126,172|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 379193722,
+      "downloads_last_month": 392126172,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -616,12 +616,12 @@
       "id": "pyproj",
       "label": "pyproj",
       "color": "lightblue",
-      "value": 58.10640073759957,
-      "title": "pyproj|25,175,883|93|1,241",
+      "value": 58.198632817434,
+      "title": "pyproj|26,012,031|93|1,242",
       "package_type": "external",
-      "downloads_last_month": 25175883,
+      "downloads_last_month": 26012031,
       "contributors": 93,
-      "stars": 1241,
+      "stars": 1242,
       "repo_url": "https://github.com/pyproj4/pyproj",
       "pypi_url": "https://pypi.org/project/pyproj/"
     },
@@ -629,12 +629,12 @@
       "id": "pysal",
       "label": "pysal",
       "color": "red",
-      "value": 39.88402053211432,
-      "title": "pysal|39,585|82|1,531",
+      "value": 39.528607922181145,
+      "title": "pysal|34,902|82|1,530",
       "package_type": "core",
-      "downloads_last_month": 39585,
+      "downloads_last_month": 34902,
       "contributors": 82,
-      "stars": 1531,
+      "stars": 1530,
       "repo_url": "https://github.com/pysal/pysal",
       "pypi_url": "https://pypi.org/project/pysal/"
     },
@@ -642,10 +642,10 @@
       "id": "python-dateutil",
       "label": "python-dateutil",
       "color": "lightblue",
-      "value": 68.99183956624447,
-      "title": "python-dateutil|1,190,330,674|data not available for now|data not available for now",
+      "value": 69.06855835388865,
+      "title": "python-dateutil|1,223,124,078|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 1190330674,
+      "downloads_last_month": 1223124078,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -655,10 +655,10 @@
       "id": "quantecon",
       "label": "quantecon",
       "color": "lightblue",
-      "value": 41.4585675516074,
-      "title": "quantecon|69,147|data not available for now|data not available for now",
+      "value": 41.30854064158805,
+      "title": "quantecon|65,568|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 69147,
+      "downloads_last_month": 65568,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -668,12 +668,12 @@
       "id": "rasterio",
       "label": "rasterio",
       "color": "lightblue",
-      "value": 54.48560536465126,
-      "title": "rasterio|6,981,347|185|2,595",
+      "value": 54.630182824252294,
+      "title": "rasterio|7,348,216|185|2,596",
       "package_type": "external",
-      "downloads_last_month": 6981347,
+      "downloads_last_month": 7348216,
       "contributors": 185,
-      "stars": 2595,
+      "stars": 2596,
       "repo_url": "https://github.com/rasterio/rasterio",
       "pypi_url": "https://pypi.org/project/rasterio/"
     },
@@ -681,10 +681,10 @@
       "id": "rasterstats",
       "label": "rasterstats",
       "color": "lightblue",
-      "value": 44.75056943858705,
-      "title": "rasterstats|221,942|data not available for now|data not available for now",
+      "value": 44.57763976091167,
+      "title": "rasterstats|208,754|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 221942,
+      "downloads_last_month": 208754,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -694,12 +694,12 @@
       "id": "requests",
       "label": "requests",
       "color": "lightblue",
-      "value": 69.54963822624879,
-      "title": "requests|1,450,383,344|795|54,716",
+      "value": 69.59661482840541,
+      "title": "requests|1,474,721,369|795|54,745",
       "package_type": "external",
-      "downloads_last_month": 1450383344,
+      "downloads_last_month": 1474721369,
       "contributors": 795,
-      "stars": 54716,
+      "stars": 54745,
       "repo_url": "https://github.com/psf/requests",
       "pypi_url": "https://pypi.org/project/requests/"
     },
@@ -707,10 +707,10 @@
       "id": "rtree",
       "label": "rtree",
       "color": "lightblue",
-      "value": 55.89223766580259,
-      "title": "rtree|11,490,640|data not available for now|data not available for now",
+      "value": 56.00669750722498,
+      "title": "rtree|11,966,122|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 11490640,
+      "downloads_last_month": 11966122,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -720,12 +720,12 @@
       "id": "scikit-learn",
       "label": "scikit-learn",
       "color": "lightblue",
-      "value": 64.10197388214596,
-      "title": "scikit-learn|210,562,290|3,585|68,205",
+      "value": 64.14114051840805,
+      "title": "scikit-learn|213,504,106|3,588|68,299",
       "package_type": "external",
-      "downloads_last_month": 210562290,
-      "contributors": 3585,
-      "stars": 68205,
+      "downloads_last_month": 213504106,
+      "contributors": 3588,
+      "stars": 68299,
       "repo_url": "https://github.com/scikit-learn/scikit-learn",
       "pypi_url": "https://pypi.org/project/scikit-learn/"
     },
@@ -733,12 +733,12 @@
       "id": "scipy",
       "label": "scipy",
       "color": "lightblue",
-      "value": 65.76774626524875,
-      "title": "scipy|379,885,984|2,030|15,221",
+      "value": 65.87327435663299,
+      "title": "scipy|394,355,917|2,034|15,245",
       "package_type": "external",
-      "downloads_last_month": 379885984,
-      "contributors": 2030,
-      "stars": 15221,
+      "downloads_last_month": 394355917,
+      "contributors": 2034,
+      "stars": 15245,
       "repo_url": "https://github.com/scipy/scipy",
       "pypi_url": "https://pypi.org/project/scipy/"
     },
@@ -746,12 +746,12 @@
       "id": "seaborn",
       "label": "seaborn",
       "color": "lightblue",
-      "value": 58.6523647029417,
-      "title": "seaborn|30,547,746|217|14,112",
+      "value": 58.638125542471485,
+      "title": "seaborn|30,394,047|217|14,121",
       "package_type": "external",
-      "downloads_last_month": 30547746,
+      "downloads_last_month": 30394047,
       "contributors": 217,
-      "stars": 14112,
+      "stars": 14121,
       "repo_url": "https://github.com/mwaskom/seaborn",
       "pypi_url": "https://pypi.org/project/seaborn/"
     },
@@ -759,11 +759,11 @@
       "id": "segregation",
       "label": "segregation",
       "color": "orange",
-      "value": 39.6630897899442,
-      "title": "segregation|36,605|18|124",
+      "value": 39.259822356206165,
+      "title": "segregation|31,732|19|124",
       "package_type": "module",
-      "downloads_last_month": 36605,
-      "contributors": 18,
+      "downloads_last_month": 31732,
+      "contributors": 19,
       "stars": 124,
       "repo_url": "https://github.com/pysal/segregation",
       "pypi_url": "https://pypi.org/project/segregation/"
@@ -772,12 +772,12 @@
       "id": "shapely",
       "label": "shapely",
       "color": "lightblue",
-      "value": 61.19736670414428,
-      "title": "shapely|75,251,983|177|4,544",
+      "value": 61.2601435326293,
+      "title": "shapely|76,944,206|177|4,551",
       "package_type": "external",
-      "downloads_last_month": 75251983,
+      "downloads_last_month": 76944206,
       "contributors": 177,
-      "stars": 4544,
+      "stars": 4551,
       "repo_url": "https://github.com/shapely/shapely",
       "pypi_url": "https://pypi.org/project/shapely/"
     },
@@ -785,10 +785,10 @@
       "id": "simplejson",
       "label": "simplejson",
       "color": "lightblue",
-      "value": 59.951787800315884,
-      "title": "simplejson|48,405,022|data not available for now|data not available for now",
+      "value": 60.02058519520246,
+      "title": "simplejson|49,599,196|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 48405022,
+      "downloads_last_month": 49599196,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -798,10 +798,10 @@
       "id": "soupsieve",
       "label": "soupsieve",
       "color": "lightblue",
-      "value": 65.38600080840412,
-      "title": "soupsieve|331,835,771|data not available for now|data not available for now",
+      "value": 65.44943672230373,
+      "title": "soupsieve|339,377,129|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 331835771,
+      "downloads_last_month": 339377129,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -811,12 +811,12 @@
       "id": "spaghetti",
       "label": "spaghetti",
       "color": "orange",
-      "value": 39.785111007795024,
-      "title": "spaghetti|38,222|24|285",
+      "value": 39.473314949089946,
+      "title": "spaghetti|34,225|24|286",
       "package_type": "module",
-      "downloads_last_month": 38222,
+      "downloads_last_month": 34225,
       "contributors": 24,
-      "stars": 285,
+      "stars": 286,
       "repo_url": "https://github.com/pysal/spaghetti",
       "pypi_url": "https://pypi.org/project/spaghetti/"
     },
@@ -824,10 +824,10 @@
       "id": "spglm",
       "label": "spglm",
       "color": "orange",
-      "value": 40.7004867384166,
-      "title": "spglm|52,862|9|37",
+      "value": 40.638562024086,
+      "title": "spglm|51,715|9|37",
       "package_type": "module",
-      "downloads_last_month": 52862,
+      "downloads_last_month": 51715,
       "contributors": 9,
       "stars": 37,
       "repo_url": "https://github.com/pysal/spglm",
@@ -837,10 +837,10 @@
       "id": "spint",
       "label": "spint",
       "color": "orange",
-      "value": 39.89299143882113,
-      "title": "spint|39,711|9|58",
+      "value": 39.38263198188654,
+      "title": "spint|33,143|9|58",
       "package_type": "module",
-      "downloads_last_month": 39711,
+      "downloads_last_month": 33143,
       "contributors": 9,
       "stars": 58,
       "repo_url": "https://github.com/pysal/spint",
@@ -850,12 +850,12 @@
       "id": "splot",
       "label": "splot",
       "color": "orange",
-      "value": 39.71527478919406,
-      "title": "splot|37,288|59|101",
+      "value": 39.349304424491734,
+      "title": "splot|32,754|59|102",
       "package_type": "module",
-      "downloads_last_month": 37288,
+      "downloads_last_month": 32754,
       "contributors": 59,
-      "stars": 101,
+      "stars": 102,
       "repo_url": "https://github.com/pysal/splot",
       "pypi_url": "https://pypi.org/project/splot/"
     },
@@ -863,10 +863,10 @@
       "id": "spopt",
       "label": "spopt",
       "color": "orange",
-      "value": 39.92866286236418,
-      "title": "spopt|40,216|24|387",
+      "value": 39.615731002340674,
+      "title": "spopt|35,996|24|387",
       "package_type": "module",
-      "downloads_last_month": 40216,
+      "downloads_last_month": 35996,
       "contributors": 24,
       "stars": 387,
       "repo_url": "https://github.com/pysal/spopt",
@@ -876,12 +876,12 @@
       "id": "spreg",
       "label": "spreg",
       "color": "orange",
-      "value": 41.90194452764329,
-      "title": "spreg|80,907|29|89",
+      "value": 41.85770757089148,
+      "title": "spreg|79,649|29|90",
       "package_type": "module",
-      "downloads_last_month": 80907,
+      "downloads_last_month": 79649,
       "contributors": 29,
-      "stars": 89,
+      "stars": 90,
       "repo_url": "https://github.com/pysal/spreg",
       "pypi_url": "https://pypi.org/project/spreg/"
     },
@@ -889,12 +889,12 @@
       "id": "statsmodels",
       "label": "statsmodels",
       "color": "lightblue",
-      "value": 59.30027243568709,
-      "title": "statsmodels|38,428,841|630|11,751",
+      "value": 59.473781800756925,
+      "title": "statsmodels|40,864,956|637|11,764",
       "package_type": "external",
-      "downloads_last_month": 38428841,
-      "contributors": 630,
-      "stars": 11751,
+      "downloads_last_month": 40864956,
+      "contributors": 637,
+      "stars": 11764,
       "repo_url": "https://github.com/statsmodels/statsmodels",
       "pypi_url": "https://pypi.org/project/statsmodels/"
     },
@@ -902,10 +902,10 @@
       "id": "sympy",
       "label": "sympy",
       "color": "lightblue",
-      "value": 63.38172367978727,
-      "title": "sympy|163,144,663|data not available for now|data not available for now",
+      "value": 63.46479368380584,
+      "title": "sympy|168,016,863|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 163144663,
+      "downloads_last_month": 168016863,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -915,10 +915,10 @@
       "id": "threadpoolctl",
       "label": "threadpoolctl",
       "color": "lightblue",
-      "value": 64.01612581665455,
-      "title": "threadpoolctl|204,255,237|data not available for now|data not available for now",
+      "value": 64.08645910624463,
+      "title": "threadpoolctl|209,408,211|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 204255237,
+      "downloads_last_month": 209408211,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -928,11 +928,11 @@
       "id": "tobler",
       "label": "tobler",
       "color": "orange",
-      "value": 41.81647295966975,
-      "title": "tobler|78,494|12|172",
+      "value": 41.715539911890154,
+      "title": "tobler|75,737|13|172",
       "package_type": "module",
-      "downloads_last_month": 78494,
-      "contributors": 12,
+      "downloads_last_month": 75737,
+      "contributors": 13,
       "stars": 172,
       "repo_url": "https://github.com/pysal/tobler",
       "pypi_url": "https://pypi.org/project/tobler/"
@@ -941,10 +941,10 @@
       "id": "tqdm",
       "label": "tqdm",
       "color": "lightblue",
-      "value": 66.43037504401833,
-      "title": "tqdm|480,392,435|data not available for now|data not available for now",
+      "value": 66.49229283847498,
+      "title": "tqdm|491,045,770|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 480392435,
+      "downloads_last_month": 491045770,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -954,10 +954,10 @@
       "id": "typing-extensions",
       "label": "typing-extensions",
       "color": "lightblue",
-      "value": 70.06782737219596,
-      "title": "typing-extensions|1,742,626,086|data not available for now|data not available for now",
+      "value": 70.12387523408017,
+      "title": "typing-extensions|1,777,571,010|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 1742626086,
+      "downloads_last_month": 1777571010,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -967,10 +967,10 @@
       "id": "tzdata",
       "label": "tzdata",
       "color": "lightblue",
-      "value": 67.50526941922588,
-      "title": "tzdata|703,014,893|data not available for now|data not available for now",
+      "value": 67.66099538473667,
+      "title": "tzdata|742,886,329|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 703014893,
+      "downloads_last_month": 742886329,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -980,10 +980,10 @@
       "id": "urllib3",
       "label": "urllib3",
       "color": "lightblue",
-      "value": 69.7549215924756,
-      "title": "urllib3|1,559,785,433|data not available for now|data not available for now",
+      "value": 69.79788678894843,
+      "title": "urllib3|1,583,707,197|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 1559785433,
+      "downloads_last_month": 1583707197,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -993,10 +993,10 @@
       "id": "wrapt",
       "label": "wrapt",
       "color": "lightblue",
-      "value": 66.24131431865976,
-      "title": "wrapt|449,272,560|data not available for now|data not available for now",
+      "value": 66.28740019379461,
+      "title": "wrapt|456,667,420|data not available for now|data not available for now",
       "package_type": "external",
-      "downloads_last_month": 449272560,
+      "downloads_last_month": 456667420,
       "contributors": null,
       "stars": null,
       "repo_url": null,
@@ -1008,385 +1008,385 @@
       "from": "pysal",
       "to": "access",
       "color": "#d62728",
-      "width": 1.0
+      "width": 1.017
     },
     {
       "from": "access",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "geopandas",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "geopandas",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "geopandas",
       "to": "pandas",
       "color": "#1f77b4",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "pandas",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "pandas",
       "to": "python-dateutil",
       "color": "#1f77b4",
-      "width": 4.241
+      "width": 4.318
     },
     {
       "from": "python-dateutil",
       "to": "tzdata",
       "color": "#1f77b4",
-      "width": 3.491
+      "width": 3.586
     },
     {
       "from": "geopandas",
       "to": "pyogrio",
       "color": "#1f77b4",
-      "width": 1.349
+      "width": 1.351
     },
     {
       "from": "pyogrio",
       "to": "certifi",
       "color": "#1f77b4",
-      "width": 4.858
+      "width": 4.915
     },
     {
       "from": "pyogrio",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "pyogrio",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "geopandas",
       "to": "pyproj",
       "color": "#1f77b4",
-      "width": 1.471
+      "width": 1.484
     },
     {
       "from": "pyproj",
       "to": "certifi",
       "color": "#1f77b4",
-      "width": 4.858
+      "width": 4.915
     },
     {
       "from": "geopandas",
       "to": "shapely",
       "color": "#1f77b4",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "shapely",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "access",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "access",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "access",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "scipy",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "pysal",
       "to": "beautifulsoup4",
       "color": "#d62728",
-      "width": 1.0
+      "width": 2.681
     },
     {
       "from": "beautifulsoup4",
       "to": "soupsieve",
       "color": "#1f77b4",
-      "width": 2.711
+      "width": 2.748
     },
     {
       "from": "beautifulsoup4",
       "to": "typing-extensions",
       "color": "#1f77b4",
-      "width": 4.922
+      "width": 5.0
     },
     {
       "from": "pysal",
       "to": "esda",
       "color": "#d62728",
-      "width": 1.041
+      "width": 1.04
     },
     {
       "from": "esda",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "esda",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "libpysal",
       "to": "beautifulsoup4",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 2.681
     },
     {
       "from": "libpysal",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "libpysal",
       "to": "jinja2",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 3.52
     },
     {
       "from": "jinja2",
       "to": "markupsafe",
       "color": "#1f77b4",
-      "width": 3.702
+      "width": 3.757
     },
     {
       "from": "libpysal",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "libpysal",
       "to": "packaging",
       "color": "#ff7f0e",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "libpysal",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "libpysal",
       "to": "platformdirs",
       "color": "#ff7f0e",
-      "width": 3.364
+      "width": 3.41
     },
     {
       "from": "libpysal",
       "to": "requests",
       "color": "#ff7f0e",
-      "width": 4.578
+      "width": 4.643
     },
     {
       "from": "requests",
       "to": "certifi",
       "color": "#1f77b4",
-      "width": 4.858
+      "width": 4.915
     },
     {
       "from": "requests",
       "to": "charset-normalizer",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 4.657
     },
     {
       "from": "requests",
       "to": "idna",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 4.889
     },
     {
       "from": "requests",
       "to": "urllib3",
       "color": "#1f77b4",
-      "width": 4.71
+      "width": 4.776
     },
     {
       "from": "libpysal",
       "to": "scikit-learn",
       "color": "#ff7f0e",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "scikit-learn",
       "to": "joblib",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 2.338
     },
     {
       "from": "joblib",
       "to": "cloudpickle",
       "color": "#1f77b4",
-      "width": 2.353
+      "width": 2.395
     },
     {
       "from": "scikit-learn",
       "to": "narwhals",
       "color": "#1f77b4",
-      "width": 2.12
+      "width": 2.159
     },
     {
       "from": "scikit-learn",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "scikit-learn",
       "to": "scipy",
       "color": "#1f77b4",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "scikit-learn",
       "to": "threadpoolctl",
       "color": "#1f77b4",
-      "width": 2.343
+      "width": 2.373
     },
     {
       "from": "libpysal",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "libpysal",
       "to": "shapely",
       "color": "#ff7f0e",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "esda",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "esda",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "esda",
       "to": "scikit-learn",
       "color": "#ff7f0e",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "esda",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "esda",
       "to": "shapely",
       "color": "#ff7f0e",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "pysal",
       "to": "geopandas",
       "color": "#d62728",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "pysal",
       "to": "giddy",
       "color": "#d62728",
-      "width": 1.0
+      "width": 1.023
     },
     {
       "from": "giddy",
       "to": "esda",
       "color": "#ff7f0e",
-      "width": 1.041
+      "width": 1.04
     },
     {
       "from": "giddy",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "giddy",
       "to": "mapclassify",
       "color": "#ff7f0e",
-      "width": 1.065
+      "width": 1.066
     },
     {
       "from": "mapclassify",
       "to": "networkx",
       "color": "#ff7f0e",
-      "width": 2.536
+      "width": 2.586
     },
     {
       "from": "mapclassify",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "mapclassify",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "mapclassify",
       "to": "scikit-learn",
       "color": "#ff7f0e",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "mapclassify",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "giddy",
       "to": "matplotlib",
       "color": "#ff7f0e",
-      "width": 2.288
+      "width": 2.333
     },
     {
       "from": "matplotlib",
@@ -1398,7 +1398,7 @@
       "from": "contourpy",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "matplotlib",
@@ -1410,235 +1410,235 @@
       "from": "matplotlib",
       "to": "fonttools",
       "color": "#1f77b4",
-      "width": 2.466
+      "width": 2.518
     },
     {
       "from": "matplotlib",
       "to": "kiwisolver",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 2.296
     },
     {
       "from": "matplotlib",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "matplotlib",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "matplotlib",
       "to": "pillow",
       "color": "#1f77b4",
-      "width": 3.452
+      "width": 3.513
     },
     {
       "from": "matplotlib",
       "to": "pyparsing",
       "color": "#1f77b4",
-      "width": 2.829
+      "width": 2.879
     },
     {
       "from": "matplotlib",
       "to": "python-dateutil",
       "color": "#1f77b4",
-      "width": 4.241
+      "width": 4.318
     },
     {
       "from": "giddy",
       "to": "quantecon",
       "color": "#ff7f0e",
-      "width": 1.025
+      "width": 1.024
     },
     {
       "from": "quantecon",
       "to": "numba",
       "color": "#1f77b4",
-      "width": 1.768
+      "width": 1.792
     },
     {
       "from": "numba",
       "to": "llvmlite",
       "color": "#1f77b4",
-      "width": 1.765
+      "width": 1.787
     },
     {
       "from": "numba",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "quantecon",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "quantecon",
       "to": "requests",
       "color": "#1f77b4",
-      "width": 4.578
+      "width": 4.643
     },
     {
       "from": "quantecon",
       "to": "scipy",
       "color": "#1f77b4",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "quantecon",
       "to": "sympy",
       "color": "#1f77b4",
-      "width": 2.2
+      "width": 2.23
     },
     {
       "from": "sympy",
       "to": "mpmath",
       "color": "#1f77b4",
-      "width": 2.194
+      "width": 2.223
     },
     {
       "from": "giddy",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "giddy",
       "to": "seaborn",
       "color": "#ff7f0e",
-      "width": 1.519
+      "width": 1.523
     },
     {
       "from": "seaborn",
       "to": "matplotlib",
       "color": "#1f77b4",
-      "width": 2.288
+      "width": 2.333
     },
     {
       "from": "seaborn",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "seaborn",
       "to": "pandas",
       "color": "#1f77b4",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "pysal",
       "to": "gwlearn",
       "color": "#d62728",
-      "width": 1.011
+      "width": 1.01
     },
     {
       "from": "gwlearn",
       "to": "geopandas",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "gwlearn",
       "to": "joblib",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 2.338
     },
     {
       "from": "gwlearn",
       "to": "libpysal",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "gwlearn",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "gwlearn",
       "to": "pandas",
       "color": "#1f77b4",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "gwlearn",
       "to": "scikit-learn",
       "color": "#1f77b4",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "gwlearn",
       "to": "scipy",
       "color": "#1f77b4",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "pysal",
       "to": "inequality",
       "color": "#d62728",
-      "width": 1.0
+      "width": 1.017
     },
     {
       "from": "inequality",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "inequality",
       "to": "matplotlib",
       "color": "#ff7f0e",
-      "width": 2.288
+      "width": 2.333
     },
     {
       "from": "inequality",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "inequality",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "inequality",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "pysal",
       "to": "lazy-loader",
       "color": "#d62728",
-      "width": 1.564
+      "width": 1.593
     },
     {
       "from": "lazy-loader",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "pysal",
       "to": "libpysal",
       "color": "#d62728",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "pysal",
       "to": "mapclassify",
       "color": "#d62728",
-      "width": 1.065
+      "width": 1.066
     },
     {
       "from": "pysal",
@@ -1650,19 +1650,19 @@
       "from": "mgwr",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "mgwr",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "mgwr",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "mgwr",
@@ -1674,19 +1674,19 @@
       "from": "spglm",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "spglm",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "spglm",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "spglm",
@@ -1698,31 +1698,31 @@
       "from": "spreg",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "spreg",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "spreg",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "spreg",
       "to": "scikit-learn",
       "color": "#ff7f0e",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "spreg",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "mgwr",
@@ -1734,73 +1734,73 @@
       "from": "pysal",
       "to": "momepy",
       "color": "#d62728",
-      "width": 1.026
+      "width": 1.025
     },
     {
       "from": "momepy",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "momepy",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "momepy",
       "to": "networkx",
       "color": "#ff7f0e",
-      "width": 2.536
+      "width": 2.586
     },
     {
       "from": "momepy",
       "to": "packaging",
       "color": "#ff7f0e",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "momepy",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "momepy",
       "to": "shapely",
       "color": "#ff7f0e",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "momepy",
       "to": "tqdm",
       "color": "#ff7f0e",
-      "width": 3.059
+      "width": 3.102
     },
     {
       "from": "pysal",
       "to": "numpy",
       "color": "#d62728",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "pysal",
       "to": "packaging",
       "color": "#d62728",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "pysal",
       "to": "pandas",
       "color": "#d62728",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "pysal",
       "to": "platformdirs",
       "color": "#d62728",
-      "width": 3.364
+      "width": 3.41
     },
     {
       "from": "pysal",
@@ -1812,163 +1812,163 @@
       "from": "pointpats",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "pointpats",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "pointpats",
       "to": "matplotlib",
       "color": "#ff7f0e",
-      "width": 2.288
+      "width": 2.333
     },
     {
       "from": "pointpats",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "pointpats",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "pointpats",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "pointpats",
       "to": "shapely",
       "color": "#ff7f0e",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "pysal",
       "to": "requests",
       "color": "#d62728",
-      "width": 4.578
+      "width": 4.643
     },
     {
       "from": "pysal",
       "to": "scikit-learn",
       "color": "#d62728",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "pysal",
       "to": "scipy",
       "color": "#d62728",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "pysal",
       "to": "segregation",
       "color": "#d62728",
-      "width": 1.018
+      "width": 1.017
     },
     {
       "from": "segregation",
       "to": "deprecation",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.826
     },
     {
       "from": "deprecation",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "segregation",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "segregation",
       "to": "joblib",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 2.338
     },
     {
       "from": "segregation",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "segregation",
       "to": "mapclassify",
       "color": "#ff7f0e",
-      "width": 1.065
+      "width": 1.066
     },
     {
       "from": "segregation",
       "to": "matplotlib",
       "color": "#ff7f0e",
-      "width": 2.288
+      "width": 2.333
     },
     {
       "from": "segregation",
       "to": "numba",
       "color": "#ff7f0e",
-      "width": 1.768
+      "width": 1.792
     },
     {
       "from": "segregation",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "segregation",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "segregation",
       "to": "pyproj",
       "color": "#ff7f0e",
-      "width": 1.471
+      "width": 1.484
     },
     {
       "from": "segregation",
       "to": "scikit-learn",
       "color": "#ff7f0e",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "segregation",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "segregation",
       "to": "seaborn",
       "color": "#ff7f0e",
-      "width": 1.519
+      "width": 1.523
     },
     {
       "from": "segregation",
       "to": "tqdm",
       "color": "#ff7f0e",
-      "width": 3.059
+      "width": 3.102
     },
     {
       "from": "pysal",
       "to": "shapely",
       "color": "#d62728",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "pysal",
@@ -1980,49 +1980,49 @@
       "from": "spaghetti",
       "to": "esda",
       "color": "#ff7f0e",
-      "width": 1.041
+      "width": 1.04
     },
     {
       "from": "spaghetti",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "spaghetti",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "spaghetti",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "spaghetti",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "spaghetti",
       "to": "rtree",
       "color": "#ff7f0e",
-      "width": 1.318
+      "width": 1.328
     },
     {
       "from": "spaghetti",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "spaghetti",
       "to": "shapely",
       "color": "#ff7f0e",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "pysal",
@@ -2034,25 +2034,25 @@
       "from": "pysal",
       "to": "spint",
       "color": "#d62728",
-      "width": 1.019
+      "width": 1.017
     },
     {
       "from": "spint",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "spint",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "spint",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "spint",
@@ -2070,61 +2070,61 @@
       "from": "pysal",
       "to": "splot",
       "color": "#d62728",
-      "width": 1.018
+      "width": 1.017
     },
     {
       "from": "splot",
       "to": "esda",
       "color": "#ff7f0e",
-      "width": 1.041
+      "width": 1.04
     },
     {
       "from": "splot",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "splot",
       "to": "giddy",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.023
     },
     {
       "from": "splot",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "splot",
       "to": "mapclassify",
       "color": "#ff7f0e",
-      "width": 1.065
+      "width": 1.066
     },
     {
       "from": "splot",
       "to": "matplotlib",
       "color": "#ff7f0e",
-      "width": 2.288
+      "width": 2.333
     },
     {
       "from": "splot",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "splot",
       "to": "packaging",
       "color": "#ff7f0e",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "splot",
       "to": "seaborn",
       "color": "#ff7f0e",
-      "width": 1.519
+      "width": 1.523
     },
     {
       "from": "splot",
@@ -2136,43 +2136,43 @@
       "from": "pysal",
       "to": "spopt",
       "color": "#d62728",
-      "width": 1.019
+      "width": 1.018
     },
     {
       "from": "spopt",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "spopt",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "spopt",
       "to": "mapclassify",
       "color": "#ff7f0e",
-      "width": 1.065
+      "width": 1.066
     },
     {
       "from": "spopt",
       "to": "networkx",
       "color": "#ff7f0e",
-      "width": 2.536
+      "width": 2.586
     },
     {
       "from": "spopt",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "spopt",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "spopt",
@@ -2184,25 +2184,25 @@
       "from": "spopt",
       "to": "pulp",
       "color": "#ff7f0e",
-      "width": 1.231
+      "width": 1.238
     },
     {
       "from": "spopt",
       "to": "scikit-learn",
       "color": "#ff7f0e",
-      "width": 2.363
+      "width": 2.386
     },
     {
       "from": "spopt",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "spopt",
       "to": "shapely",
       "color": "#ff7f0e",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "spopt",
@@ -2214,7 +2214,7 @@
       "from": "spopt",
       "to": "tqdm",
       "color": "#ff7f0e",
-      "width": 3.059
+      "width": 3.102
     },
     {
       "from": "pysal",
@@ -2232,61 +2232,61 @@
       "from": "tobler",
       "to": "geopandas",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.357
     },
     {
       "from": "tobler",
       "to": "joblib",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 2.338
     },
     {
       "from": "tobler",
       "to": "libpysal",
       "color": "#ff7f0e",
-      "width": 1.0
+      "width": 1.056
     },
     {
       "from": "tobler",
       "to": "numpy",
       "color": "#ff7f0e",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "tobler",
       "to": "pandas",
       "color": "#ff7f0e",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "tobler",
       "to": "rasterio",
       "color": "#ff7f0e",
-      "width": 1.248
+      "width": 1.257
     },
     {
       "from": "rasterio",
       "to": "affine",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.255
     },
     {
       "from": "affine",
       "to": "attrs",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 3.846
     },
     {
       "from": "rasterio",
       "to": "attrs",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 3.846
     },
     {
       "from": "rasterio",
       "to": "certifi",
       "color": "#1f77b4",
-      "width": 4.858
+      "width": 4.915
     },
     {
       "from": "rasterio",
@@ -2298,7 +2298,7 @@
       "from": "rasterio",
       "to": "click-plugins",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.706
     },
     {
       "from": "click-plugins",
@@ -2322,25 +2322,25 @@
       "from": "rasterio",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "rasterio",
       "to": "pyparsing",
       "color": "#1f77b4",
-      "width": 2.829
+      "width": 2.879
     },
     {
       "from": "tobler",
       "to": "rasterstats",
       "color": "#ff7f0e",
-      "width": 1.044
+      "width": 1.043
     },
     {
       "from": "rasterstats",
       "to": "affine",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.255
     },
     {
       "from": "rasterstats",
@@ -2358,139 +2358,139 @@
       "from": "rasterstats",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "rasterstats",
       "to": "pyogrio",
       "color": "#1f77b4",
-      "width": 1.349
+      "width": 1.351
     },
     {
       "from": "rasterstats",
       "to": "rasterio",
       "color": "#1f77b4",
-      "width": 1.248
+      "width": 1.257
     },
     {
       "from": "rasterstats",
       "to": "shapely",
       "color": "#1f77b4",
-      "width": 1.815
+      "width": 1.832
     },
     {
       "from": "rasterstats",
       "to": "simplejson",
       "color": "#1f77b4",
-      "width": 1.654
+      "width": 1.668
     },
     {
       "from": "tobler",
       "to": "scipy",
       "color": "#ff7f0e",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "tobler",
       "to": "statsmodels",
       "color": "#ff7f0e",
-      "width": 1.582
+      "width": 1.606
     },
     {
       "from": "statsmodels",
       "to": "formulaic",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.38
     },
     {
       "from": "formulaic",
       "to": "interface-meta",
       "color": "#1f77b4",
-      "width": 1.0
+      "width": 1.377
     },
     {
       "from": "formulaic",
       "to": "narwhals",
       "color": "#1f77b4",
-      "width": 2.12
+      "width": 2.159
     },
     {
       "from": "formulaic",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "formulaic",
       "to": "pandas",
       "color": "#1f77b4",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "formulaic",
       "to": "scipy",
       "color": "#1f77b4",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "formulaic",
       "to": "typing-extensions",
       "color": "#1f77b4",
-      "width": 4.922
+      "width": 5.0
     },
     {
       "from": "formulaic",
       "to": "wrapt",
       "color": "#1f77b4",
-      "width": 2.991
+      "width": 3.027
     },
     {
       "from": "statsmodels",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "statsmodels",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "statsmodels",
       "to": "pandas",
       "color": "#1f77b4",
-      "width": 3.465
+      "width": 3.513
     },
     {
       "from": "statsmodels",
       "to": "patsy",
       "color": "#1f77b4",
-      "width": 1.561
+      "width": 1.587
     },
     {
       "from": "patsy",
       "to": "numpy",
       "color": "#1f77b4",
-      "width": 4.085
+      "width": 4.162
     },
     {
       "from": "patsy",
       "to": "packaging",
       "color": "#1f77b4",
-      "width": 5.0
+      "width": 1.0
     },
     {
       "from": "statsmodels",
       "to": "scipy",
       "color": "#1f77b4",
-      "width": 2.831
+      "width": 2.884
     },
     {
       "from": "tobler",
       "to": "tqdm",
       "color": "#ff7f0e",
-      "width": 3.059
+      "width": 3.102
     }
   ]
 }
